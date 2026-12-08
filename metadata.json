@@ -1,0 +1,6 @@
+{
+  "name": "SCAMVERSE",
+  "description": "Simulador narrativo de central de atendimento fictícia, economia cenográfica e progressão corporativa — SCAMVERSE 2.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
